@@ -68,4 +68,4 @@ cd frontend && npm install && npm run dev
 
 ---
 
-> Projet en cours de réalisation — pas un produit final.
+> Projet personnel de télémétrie + analyse des statistiques dans un but d'amélioration continue.
